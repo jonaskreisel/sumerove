@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumerove.eu - Mezopotámské náboženství</title>
+    <style>
+        /* Reset a základní styly */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f4e4bc; /* Pískový podklad */
+            color: #3c2f2f; /* Tmavě hnědá barva textu */
+            line-height: 1.6;
+        }
+
+        /* Hlavička */
+        header {
+            background-color: #8b6f47; /* Hnědá barva hlavičky */
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #e0c097; /* Světlý pískový tón */
+        }
+
+        /* Navigační menu */
+        .nav-menu {
+            display: flex;
+            gap: 1rem;
+            list-style: none;
+        }
+
+        .nav-menu a {
+            color: #e0c097;
+            text-decoration: none;
+            font-size: 0.9rem;
+            padding: 0.5rem;
+            transition: color 0.3s;
+        }
+
+        .nav-menu a:hover {
+            color: #2a6f97; /* Modrý akcent při přejetí */
+        }
+
+        .nav-menu a.active {
+            color: #2a6f97;
+            font-weight: bold;
+        }
+
+        /* Hamburger menu pro mobilní zařízení */
+        .hamburger {
+            display: none;
+            font-size: 1.5rem;
+            color: #e0c097;
+            cursor: pointer;
+        }
+
+        /* Hlavní obsah */
+        main {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        section {
+            display: none;
+            padding: 2rem;
+            background-color: #fffaf0; /* Světlý pískový podklad sekcí */
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2rem;
+        }
+
+        section.active {
+            display: block;
+        }
+
+        h1, h2 {
+            color: #2a6f97; /* Modrý akcent pro nadpisy */
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 2rem;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        /* Responzivní design */
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 60px;
+                right: 1rem;
+                background-color: #8b6f47;
+                padding: 1rem;
+                border-radius: 8px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .hamburger {
+                display: block;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            h2 {
+                font-size: 1.2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .logo {
+                font-size: 1.2rem;
+            }
+
+            section {
+                padding: 1rem;
+            }
+
+            .nav-menu a {
+                font-size: 0.8rem;
+            }
+        }
+
+        /* Animace pro přechod stránek */
+        section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.5s ease, transform 0.5s ease;
+        }
+
+        section.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Sumerove.eu</div>
+            <div class="hamburger">☰</div>
+            <ul class="nav-menu">
+                <li><a href="#uvod" class="nav-link active">Úvod</a></li>
+                <li><a href="#bozstva" class="nav-link">Božstva</a></li>
+                <li><a href="#zikkuraty" class="nav-link">Zikkuraty</a></li>
+                <li><a href="#ritualy" class="nav-link">Rituály</a></li>
+                <li><a href="#myty" class="nav-link">Mýty a podsvětí</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="uvod" class="active">
+            <h1>Úvod</h1>
+            <p>Starověká Mezopotámie, ležící mezi řekami Eufrat a Tigris, byla kolébkou jedné z nejstarších civilizací světa. Náboženství hrálo v životě jejích obyvatel naprosto klíčovou roli – ovlivňovalo politiku, zákony, vědu i každodenní zvyky. Mezopotámci věřili v množství bohů a bohyní, kteří vládli různým oblastem přírody i lidského života. Každé město mělo svého ochránce, jehož sídlem byl chrám či monumentální zikkurat.</p>
+            <p>Víra nebyla jen soukromou záležitostí – obřady, slavnosti a oběti byly veřejnými událostmi, které měly zajistit přízeň bohů a udržet řád ve světě. Představy o podsvětí, příběhy o stvoření a hrdinské mýty se zachovaly na hliněných tabulkách psaných klínovým písmem a dodnes nám přibližují duchovní svět prvních městských kultur.</p>
+            <p>Na tomto webu se seznámíte s hlavními mezopotámskými bohy, posvátnými chrámy a zikkuraty, rituály a slavnostmi i s legendami, které dodnes ovlivňují naše chápání mýtů a náboženství.</p>
+        </section>
+
+        <section id="bozstva">
+            <h1>Božstva</h1>
+            <h2>Bohové a bohyně Mezopotámie</h2>
+            <p>Náboženský svět Mezopotámie byl mimořádně bohatý a rozmanitý. Obyvatelé věřili v množství bohů a bohyní, kteří ovládali přírodní síly i lidský osud. Každé město uctívalo svého hlavního boha, ale pantheon byl společný a propojený. Mezopotámci vnímali bohy jako bytosti nadané obrovskou mocí, ale také se slabostmi a emocemi podobnými lidem.</p>
+            <p>Na vrcholu stál An (někdy nazývaný Anu), bůh nebe a otec bohů. Představoval nejvyšší autoritu, i když v pozdějších dobách ustoupil do pozadí. Velký význam měl také Enlil, bůh větru a bouří, vládce země a ochránce řádu. Jeho rozhodnutí určovala osudy lidí i panovníků. Dalším významným bohem byl Enki, bůh vody, moudrosti a kouzel. Často vystupoval jako ochránce lidstva, který hledal způsoby, jak lidem pomoci, například při velké potopě.</p>
+            <p>Slunce zosobňoval Utu (v Babylónii známý jako Šamaš), bůh světla, spravedlnosti a práva. Lidé se na něj obraceli při soudních sporech a věřili, že svým pohledem odhalí pravdu. Jeho sestra Inanna (později Ištar) byla bohyní lásky, plodnosti, ale i války. Byla jednou z nejuctívanějších a nejoblíbenějších bohyň, spojovanou s krásou, odvahou a také s dramatickými mýty o sestupu do podsvětí.</p>
+            <p>Z božstev pozdějších dob vystupuje Marduk, patron Babylonu, který se stal vrchním bohem babylonského pantheonu. Podle mýtu zvítězil nad pramořskou bohyní Tiamat a stvořil svět z jejího těla.</p>
+            <p>Významní byli i další bohové: Nanna, bůh měsíce, přinášející světlo noci a symbol času; Ninhursag, matka-země, ochránkyně plodnosti a porodů; Ninurta, bůh války, lovu a zemědělství. Podsvětí vládla přísná Ereshkigal, která přijímala duše zemřelých, a její manžel Nergal, bůh války a nemocí, zosobňoval smrt a ničivou sílu. Zajímavým božstvem byla i Ninkasi, bohyně piva, která připomíná význam tohoto nápoje v mezopotámské společnosti.</p>
+            <p>Tento pestrý panteon odráží, jak Mezopotámci chápali svět: bohové byli všude přítomní a jejich vůle zasahovala do každého aspektu života, od počasí až po největší politická rozhodnutí.</p>
+        </section>
+
+        <section id="zikkuraty">
+            <h1>Zikkuraty</h1>
+            <h2>Zikkuraty – schodiště k bohům</h2>
+            <p>Zikkuraty patří mezi nejvýraznější symboly mezopotámské architektury a náboženství. Tyto monumentální stavby měly podobu stupňovitých věží s několika terasami, které se postupně zužovaly směrem vzhůru. Jejich hlavní funkcí nebyla obrana ani bydlení, ale náboženský význam – zikkurat byl chápán jako most mezi nebem a zemí, místo, kde se mohli bohové „sestupovat“ k lidem.</p>
+            <p>Každý zikkurat byl součástí chrámového komplexu, který stál v centru města. Na jeho vrcholu se nacházel svatostánek zasvěcený určitému božstvu, kam měli přístup jen kněží. Obyčejní lidé se účastnili obřadů dole u chrámu, ale věřili, že samotná přítomnost zikkuratu zajišťuje blízkost boha a ochranu města.</p>
+            <p>Zikkuraty byly stavěny z nepálených cihel, které byly pokryty pálenými, aby odolaly větru a dešti. Často byly zdobeny barevnými glazurami a jejich masivní schodiště symbolicky vedla směrem k nebi. Nejznámějším příkladem je Etemenanki v Babylonu, zasvěcený bohu Mardukovi, který bývá někdy spojován s biblickou „věží v Babelu“. Další významné zikkuraty stály v Uru, Uruku nebo Nippuru.</p>
+            <p>Tyto stavby nejen ukazují technické dovednosti Mezopotámců, ale také jejich hlubokou víru, že život lidí je neoddělitelně spojen s přízní bohů sídlících vysoko nad nimi.</p>
+        </section>
+
+        <section id="ritualy">
+            <h1>Rituály</h1>
+            <h2>Náboženské rituály</h2>
+            <p>Rituály tvořily základ náboženského života v Mezopotámii a byly chápány jako nezbytný prostředek k udržení harmonie mezi lidmi a bohy. Každodenní obřady se konaly v chrámech, kde kněží předkládali bohům dary v podobě jídla, pití či zvířecích obětí. Tyto dary nebyly pouhými symboly – Mezopotámci věřili, že bohové skutečně přijímají jejich podstatu a oplácejí přízní.</p>
+            <p>Velký význam měly také slavnostní procesí a svátky. Nejznámější byla novoroční slavnost Akitu v Babylonu, během níž byl znovu potvrzen vládní mandát krále a symbolicky obnoven řád světa. Obřady zahrnovaly recitaci stvořitelského mýtu Enuma eliš, očistné rituály i slavnostní průvody soch bohů.</p>
+            <p>Součástí náboženského života bylo i věštění. Kněží a věštci zkoumali znamení na obloze, pohyby planet, chování zvířat či vnitřnosti obětovaných beranů. Věřilo se, že bohové takto dávají lidem najevo své záměry. Díky těmto praktikám se Mezopotámci stali průkopníky astronomie a kalendáře.</p>
+            <p>Hudba, zpěv a recitace mýtů doprovázely mnohé obřady a přispívaly k posvátné atmosféře. Rituály nebyly jen formálním úkonem, ale způsobem, jak udržet svět v chodu, zajistit úrodu, ochranu města a blahobyt celé společnosti.</p>
+        </section>
+
+        <section id="myty">
+            <h1>Mýty a podsvětí</h1>
+            <h2>Mýty a posmrtný život</h2>
+            <p>Náboženství starověké Mezopotámie nebylo založeno na jediné svaté knize, ale na množství mýtů a eposů, které se po staletí zapisovaly klínovým písmem na hliněné tabulky. Tyto příběhy vysvětlovaly původ světa, vztah mezi lidmi a bohy i smysl lidského života.</p>
+            <p>Jedním z nejvýznamnějších textů je Enúma eliš, babylonský epos o stvoření světa. Podle něj vznikl kosmos z praoceánu, zosobněného božstvy Apsú a Tiamat. Po božském zápase zvítězil Marduk, patron Babylonu, který z těla Tiamat vytvořil nebe a zemi. Z krve jejího služebníka Kingua pak stvořil lidstvo – aby sloužilo bohům prací a obětmi. Tento mýtus ukazuje, jak Mezopotámci chápali člověka především jako služebníka vyšších sil.</p>
+            <p>Velký vliv měl i Epos o Gilgamešovi, nejstarší dochovaný epos lidstva. Vypráví o králi Uruku, který se vydává hledat nesmrtelnost po smrti svého přítele Enkidua. Gilgamešova cesta končí poznáním, že věčný život není lidským údělem. Místo toho má člověk nacházet smysl v budování, lásce a přátelství. Tento příběh ukazuje, jak Mezopotámci uvažovali o smrtelnosti a limitech lidské existence.</p>
+            <p>Dalším důležitým textem je Eridu Genesis, verze mýtu o stvoření a potopě. Podle ní bohové vytvořili lidi, aby obdělávali zemi. Když se však stali hlučnými a neukázněnými, rozhodli se je zničit potopou. Jen moudrý Ziusudra (později známý jako Atrachasís) byl varován bohem Enkim a postavil loď, na níž přežil spolu s rodinou a zvířaty. Tento mýtus je blízký biblickému příběhu o Noemovi a ukazuje univerzální lidské téma – katastrofu a záchranu.</p>
+            <p>S bohem Enkim souvisí i mýtus Enki a světový řád, který líčí, jak tento bůh moudrosti rozdělil božské funkce a přidělil jednotlivým bohům jejich úkoly. Enki zde vystupuje jako organizátor světa, který přináší lidem řád, zákony a civilizační dovednosti. Tento příběh ukazuje, že bohové nebyli jen ničivou silou, ale také ochránci a dárci kultury.</p>
+            <p>Kromě mýtů o stvoření a hrdinech se Mezopotámci zabývali i otázkou smrti. Věřili, že po skončení života duše sestupuje do podsvětí, které vládla bohyně Ereshkigal spolu se svým manželem Nergalem. Podsvětí bylo temné, prašné a bez radosti – duše zde přežívaly jako stíny, živené pouze obětinami, které jim přinášeli pozůstalí. Neexistovala zde naděje na blažený život po smrti, což činilo posmrtnou existenci spíše břemenem než útěchou.</p>
+            <p>Mýty a představy o posmrtném životě ukazují, že Mezopotámci hledali smysl a jistotu v přítomném světě. Víra v bohy, rituály a společenský řád byla jejich způsobem, jak se vyrovnat s nejistotou lidského údělu a nevyhnutelností smrti.</p>
+        </section>
+    </main>
+
+    <script>
+        // JavaScript pro přepínání stránek a hamburger menu
+        document.addEventListener('DOMContentLoaded', () => {
+            const links = document.querySelectorAll('.nav-link');
+            const sections = document.querySelectorAll('section');
+            const hamburger = document.querySelector('.hamburger');
+            const navMenu = document.querySelector('.nav-menu');
+
+            // Přepínání stránek
+            links.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+
+                    // Odebrat třídu active ze všech odkazů a sekcí
+                    links.forEach(l => l.classList.remove('active'));
+                    sections.forEach(s => s.classList.remove('active'));
+
+                    // Přidat třídu active na kliknutý odkaz a odpovídající sekci
+                    link.classList.add('active');
+                    const targetId = link.getAttribute('href').substring(1);
+                    document.getElementById(targetId).classList.add('active');
+
+                    // Zavřít menu na mobilních zařízeních
+                    if (window.innerWidth <= 768) {
+                        navMenu.classList.remove('active');
+                    }
+
+                    // Přesun na začátek stránky
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            });
+
+            // Ovládání hamburger menu
+            hamburger.addEventListener('click', () => {
+                navMenu.classList.toggle('active');
+            });
+
+            // Zavřít menu při kliknutí mimo na mobilních zařízeních
+            document.addEventListener('click', (e) => {
+                if (!navMenu.contains(e.target) && !hamburger.contains(e.target) && navMenu.classList.contains('active')) {
+                    navMenu.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
